@@ -1,0 +1,219 @@
+/*.ContenedorOtrosProductos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+}
+.Producto{
+    width: 250px;
+    border: 2px solid var(--grisMarco);
+}
+.ContenedorImgProducto img{
+    width: 100%;
+}*/
+
+.separacionProducto{
+    margin: 60px 0px;
+
+}
+
+.FlexArrowTitleProductos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 40px 0px;
+}
+.FlexArrowTitleProductos h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.FlexArrowsProductos{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.FlexArrowsProductos .ArrosProducto{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--grisClaro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all ease .3s;
+}
+
+.FlexArrowsProductos .ArrosProducto:hover{
+    background-color: var(--orange);
+}
+.ContenedorOtrosProductos {
+  display: flex;
+  /*gap: 20px;*/
+  overflow-x: auto;        /* scroll horizontal */
+  scroll-behavior: smooth; /* movimiento suave */
+
+  align-items: center;
+  /*justify-content: center; --> No va por que el 1er producto no me muestra y siempre va aver error por que se 
+    cruza con el overflox-x ; 
+    justify-content: center; hace que el contenido se centre dentro del contenedor.
+
+    Cuando la pantalla es pequeña, el carrusel intenta centrar los productos, 
+    y eso provoca que el primero no quede pegado al borde izquierdo, sino que se desplace un poco hacia el centro.
+  */
+
+  /* Ocultar barra de scroll */
+  scrollbar-width: none; /* Firefox */
+  margin: 40px 0px;
+}
+.ContenedorOtrosProductos::-webkit-scrollbar {
+  display: none; /* Chrome, Edge, Safari */
+}
+
+.Producto {
+  width: 230px;
+  flex: 0 0 auto; /* que no se rompa el carrusel */
+  border: 2px solid var(--grisMarco);
+  padding: 0px 15px;
+  cursor: pointer;
+  position: relative;
+}
+
+.ContenedorImgProducto{
+    position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.ContenedorImgProducto img {
+ position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+
+.ContenedorImgProducto .Producto-Hover{
+  opacity: 0;
+}
+
+.Producto:hover .ContenedorImgProducto .Producto-Hover {
+  opacity: 1;
+}
+
+.Producto:hover .ContenedorImgProducto .ProductoMostrar {
+  opacity: 0;
+}
+
+/*.ContenedorImgTrending{
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+.ContenedorImgTrending img{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.ContenedorImgTrending .img-hover {
+  opacity: 0;
+}
+
+
+.Trending:hover .ContenedorImgTrending .img-hover {
+  opacity: 1;
+}
+
+.Trending:hover .ContenedorImgTrending .img-mostrada {
+  opacity: 0;
+}*/
+
+
+
+.ContenedorInfoProducto h3{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.FlexPuntuacionStarProducto {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0px;
+}
+
+.FlexPuntuacionStarProducto .StarProducto{
+    color: #bfbfbf;
+}
+.ContenedorInfoProducto .PrecioProducto{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.ContenedorInfoProducto .BtnProducto{
+    margin: 10px 0px;
+    width:  100%;
+    padding: 12px 0px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: var(--grisClaro);
+    cursor: pointer;
+    transition: all ease .3s;
+}
+.ContenedorInfoProducto .BtnProducto:hover{
+    background-color: var(--orange);
+}
+
+
+.FlexIconoProducto{
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 20px 15px ;
+}
+
+.FlexIconoProducto .IconoProducto{
+    width: 30px;
+    height: 30px;
+    border-radius:50% ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--grisClaro);
+    transition: all ease .3s;
+}
+.FlexIconoProducto .IconoProducto:hover{
+    background-color: var(--orange);
+}
+
+.Producto:hover .FlexIconoProducto{
+    display: flex;
+}
+
+@media (max-width: 400px) {
+ .FlexArrowTitleProductos{
+    justify-content: center;
+    gap: 20px;
+ }
+}

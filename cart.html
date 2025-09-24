@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tu tienda online de herramientas, repuestos y accesorios con los mejores precios y calidad.">
+
+  <title>ToolPart</title>
+   <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/swipper.css">
+  <link rel="stylesheet" href="assets/css/cards.css">
+  <link rel="stylesheet" href="assets/css/categorias.css">
+  <link rel="stylesheet" href="assets/css/colores.css">
+  <link rel="stylesheet" href="assets/css/trending.css">
+  <link rel="stylesheet" href="assets/css/bannerAnuncio.css">
+  <link rel="stylesheet" href="assets/css/shopBy.css">
+  <link rel="stylesheet" href="assets/css/shopByDepart.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/contacto.css">
+  <link rel="stylesheet" href="assets/css/abaout.css">
+  <link rel="stylesheet" href="assets/css/catalago.css">
+  
+</head>
+<body>
+
+ <div class="header-fixed">
+  <!-- TOP BAR -->
+  <div class="bg-topbar">
+    <div class="w100">
+    <div class="top-bar">
+    <div class="flexIconSobreNosotros">
+      <a href="abaut.html">Sobre nosotros</a> |
+      <a href="contacto.html">Contacto</a> |
+      <a href="cart.html">Catalogo</a> 
+    </div>
+
+    <!--                                     
+    <div>
+      <a href="#">Estados Unidos (USD $)</a> |
+      <a href="#">Inglés</a>
+    </div>
+    -->
+  </div>
+  </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-container">
+      <div class="logo"><div class="hamburger" id="hamburger"><i class="fa fa-bars"></i></div><a href="index.html">TOOL<span>PART</span></a></div>
+      <div class="search">
+        <input type="text" placeholder="Buscar">
+        <button><i class="fa fa-search"></i></button>
+      </div>
+      <div class="icons">
+        <div class="flexIcons" ><i class="fa fa-phone"></i> <p class="ocultar">+01 123 456 7890</p></div>
+        <div class="flexIcons"><i class="fa fa-user"></i> <p class="ocultar">Inicia sesión</p></div>
+        <div class="flexIcons"><i class="fa fa-shopping-cart"></i> <p class="ocultar">Inicia sesión</p></div>
+      </div>
+    </div>
+  </header>
+ </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-container">
+      
+      <div class="nav-links">
+        <a href="#"><i class="fa fa-bars"></i> Examinar categorías</a>
+        <a href="#">Hogar</a>
+        <a href="#">Nuestra tienda <i class="fa fa-angle-down"></i></a>
+        <a href="#">Especial <span class="badge">VENTA</span></a>
+        <a href="#">Categorías <span class="badge hot">CALIENTE</span></a>
+        <a href="#">Mejores ofertas <i class="fa fa-angle-down"></i></a>
+        <a href="#">Elementos <i class="fa fa-angle-down"></i></a>
+        <a href="#"><i class="fa fa-star"></i> Las mejores ofertas</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <span class="close-btn" id="closeSidebar">&times;</span>
+    <a href="#"><i class="fa fa-bars"></i> Examinar categorías</a>
+    <a href="#">Hogar</a>
+    <a href="#">Nuestra tienda</a>
+    <a href="#">Especial</a>
+    <a href="#">Categorías</a>
+    <a href="#">Mejores ofertas</a>
+    <a href="#">Elementos</a>
+    <a href="#">Las mejores ofertas</a>
+  </div>
+
+  <!-- OVERLAY (fondo oscuro al abrir menú) -->
+   <div id="overlay"></div>
+
+  <div class="search1">
+      <input type="text" placeholder="Buscar">
+      <i class="fa-solid fa-magnifying-glass"></i>
+  </div>
+
+  <section class="w100">
+    <div class="bg-color-fondoTitle"><h2 class="TitleContacto">Home / Catalogo</h2></div>
+  </section>
+
+  <section>
+        <div class="w100">
+            <div class="FlexContenedorCatalado">
+
+                <aside class="filtros">
+                    
+                    <h3>Filter</h3>
+
+                    <!-- Filtro Availability -->
+                    <div class="filtro">
+                        <div class="filtro-header">
+                        Availability <span class="arrow"><i class="fa-solid fa-angle-down"></i></span>
+                        </div>
+                        <div class="filtro-contenido">
+                        <label><input type="checkbox"> In stock (23)</label><br>
+                        <label><input type="checkbox"> Out of stock (1)</label>
+                        </div>
+                    </div>
+
+                    <!-- Filtro More filters -->
+                    <div class="filtro">
+                        <div class="filtro-header">
+                        More filters <span class="arrow"><i class="fa-solid fa-angle-down"></i></span>
+                        </div>
+                        <div class="filtro-contenido">
+                            <label><input type="checkbox"> Air Tools (3)</label><br>
+                            <label><input type="checkbox"> Brushes (1)</label><br>
+                            <label><input type="checkbox"> Compressor (2)</label><br>
+                            <label><input type="checkbox"> Cutter (10)</label><br>
+                            <label><input type="checkbox"> Drill (2)</label><br>
+                            <label><input type="checkbox"> Drills (1)</label><br>
+                            <label><input type="checkbox"> Grinder (2)</label><br>
+                            <label><input type="checkbox"> Hammer (1)</label><br>
+                            <label><input type="checkbox"> Helmet (1)</label><br>
+                            <label><input type="checkbox"> Motor Tank (1)</label><br>
+                            <a href="#">+ Show more</a>
+                        </div>
+                    </div>
+
+                    <div class="filtro">
+                        <div class="filtro-header">
+                        Categorias <span class="arrow"><i class="fa-solid fa-angle-down"></i></span>
+                        </div>
+                        <div class="filtro-contenido">
+                            <label><input type="checkbox"> Taladros (5)</label><br>
+                            <label><input type="checkbox"> Cortadoras (3)</label><br>
+                            <label><input type="checkbox"> Esmeriles / Amoladoras (4)</label><br>
+                            <label><input type="checkbox"> Martillos eléctricos (2)</label><br>
+                            <label><input type="checkbox"> Compresores (2)</label><br>
+                            <label><input type="checkbox"> Accesorios de corte (6)</label><br>
+                            <label><input type="checkbox"> Cascos de seguridad (3)</label><br>
+                            <label><input type="checkbox"> Guantes y protección (2)</label><br>
+                            <label><input type="checkbox"> Herramientas manuales (5)</label><br>
+                            <label><input type="checkbox"> Kits y combos (1)</label><br>
+                        </div>
+                    </div>
+
+                    
+                </aside>
+
+                <div class="ContenedorCatalagos">
+                    <div class="FlexcontenidosCatalado">
+                        <div>
+                            <p>24 Productos</p>
+                        </div>
+                        <div class="FlexInputCatalogo">
+                            <p>Sort By</p>
+                            <select name="" id="">
+                                <option value="">Alphabetically, A-z</option>
+                                <option value="">Alphabetically, A-z</option>
+                                <option value="">Alphabetically, A-z</option>
+                                <option value="">Alphabetically, A-z</option>
+                                <option value="">Alphabetically, A-z</option>
+                            </select>
+                        </div>
+                        <!-- 
+                        <div class="FlexArrowCatalogo">
+                            <div><i class="fa-solid fa-arrow-right"></i></div>
+                            <div><i class="fa-solid fa-arrow-left"></i></div>
+                        </div>-->
+                       
+                    </div>
+                    <div class="FlexContenidosCatalado">
+                        <div class="catalado">  
+                            <div class="ContenedorImgCatalogo">
+                                <img src="//demo-toolpart.myshopify.com/cdn/shop/files/02_02.jpg?v=1711018882&width=533" alt="">
+                            </div>
+                            <div class="ContenedorInfoCatalado">
+                                <p>3PLUS HDA1564SP 15 Gauge Angled Finish Nailer</p>
+                                <div class="FlexStarCatalogo">
+                                    <div class="FlexStar">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p >(0)</p>
+                                </div>
+                                <p class="PrecioCatalogo">$1.00</p>
+                                <button class="btnCatalogo">Add to card</button>
+                            </div>
+                        </div>
+                        <div class="catalado">  
+                            <div class="ContenedorImgCatalogo">
+                                <img src="//demo-toolpart.myshopify.com/cdn/shop/files/02_02.jpg?v=1711018882&width=533" alt="">
+                            </div>
+                            <div class="ContenedorInfoCatalado">
+                                <p>3PLUS HDA1564SP 15 Gauge Angled Finish Nailer</p>
+                                <div class="FlexStarCatalogo">
+                                    <div class="FlexStar">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p >(0)</p>
+                                </div>
+                                <p class="PrecioCatalogo">$1.00</p>
+                                <button class="btnCatalogo">Add to card</button>
+                            </div>
+                        </div>
+                        <div class="catalado">  
+                            <div class="ContenedorImgCatalogo">
+                                <img src="//demo-toolpart.myshopify.com/cdn/shop/files/02_02.jpg?v=1711018882&width=533" alt="">
+                            </div>
+                            <div class="ContenedorInfoCatalado">
+                                <p>3PLUS HDA1564SP 15 Gauge Angled Finish Nailer</p>
+                                <div class="FlexStarCatalogo">
+                                    <div class="FlexStar">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p >(0)</p>
+                                </div>
+                                <p class="PrecioCatalogo">$1.00</p>
+                                <button class="btnCatalogo">Add to card</button>
+                            </div>
+                        </div>
+                        <div class="catalado">  
+                            <div class="ContenedorImgCatalogo">
+                                <img src="//demo-toolpart.myshopify.com/cdn/shop/files/02_02.jpg?v=1711018882&width=533" alt="">
+                            </div>
+                            <div class="ContenedorInfoCatalado">
+                                <p>3PLUS HDA1564SP 15 Gauge Angled Finish Nailer</p>
+                                <div class="FlexStarCatalogo">
+                                    <div class="FlexStar">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p >(0)</p>
+                                </div>
+                                <p class="PrecioCatalogo">$1.00</p>
+                                <button class="btnCatalogo">Add to card</button>
+                            </div>
+                        </div>
+                        <div class="catalado">  
+                            <div class="ContenedorImgCatalogo">
+                                <img src="//demo-toolpart.myshopify.com/cdn/shop/files/02_02.jpg?v=1711018882&width=533" alt="">
+                            </div>
+                            <div class="ContenedorInfoCatalado">
+                                <p>3PLUS HDA1564SP 15 Gauge Angled Finish Nailer</p>
+                                <div class="FlexStarCatalogo">
+                                    <div class="FlexStar">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p >(0)</p>
+                                </div>
+                                <p class="PrecioCatalogo">$1.00</p>
+                                <button class="btnCatalogo">Add to card</button>
+                            </div>
+                        </div>
+                        <div class="catalado">  
+                            <div class="ContenedorImgCatalogo">
+                                <img src="//demo-toolpart.myshopify.com/cdn/shop/files/02_02.jpg?v=1711018882&width=533" alt="">
+                            </div>
+                            <div class="ContenedorInfoCatalado">
+                                <p>3PLUS HDA1564SP 15 Gauge Angled Finish Nailer</p>
+                                <div class="FlexStarCatalogo">
+                                    <div class="FlexStar">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p >(0)</p>
+                                </div>
+                                <p class="PrecioCatalogo">$1.00</p>
+                                <button class="btnCatalogo">Add to card</button>
+                            </div>
+                        </div>
+
+                        <div class="catalado">  
+                            <div class="ContenedorImgCatalogo">
+                                <img src="//demo-toolpart.myshopify.com/cdn/shop/files/02_02.jpg?v=1711018882&width=533" alt="">
+                            </div>
+                            <div class="ContenedorInfoCatalado">
+                                <p>3PLUS HDA1564SP 15 Gauge Angled Finish Nailer</p>
+                                <div class="FlexStarCatalogo">
+                                    <div class="FlexStar">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p >(0)</p>
+                                </div>
+                                <p class="PrecioCatalogo">$1.00</p>
+                                <button class="btnCatalogo">Add to card</button>
+                            </div>
+                        </div>
+
+
+                        <div class="catalado">  
+                            <div class="ContenedorImgCatalogo">
+                                <img src="//demo-toolpart.myshopify.com/cdn/shop/files/02_02.jpg?v=1711018882&width=533" alt="">
+                            </div>
+                            <div class="ContenedorInfoCatalado">
+                                <p>3PLUS HDA1564SP 15 Gauge Angled Finish Nailer</p>
+                                <div class="FlexStarCatalogo">
+                                    <div class="FlexStar">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p >(0)</p>
+                                </div>
+                                <p class="PrecioCatalogo">$1.00</p>
+                                <button class="btnCatalogo">Add to card</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  </section>
+
+
+
+  <footer>
+    <div class="bg-footerEmail">
+        <div class="w100">
+            <div class="FlexContenedorEmail">
+                <div class="flexEmail">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div class="TextoEmail">
+                        <h4 class="Subtitulo">
+                            Únase a nuestro boletín y obtenga $ 20 de descuento para su primer pedido
+                        </h4>
+                        <p class="parrafo">Reciba actualizaciones por correo electrónico sobre nuestra última tienda y ofertas especiales.</p>
+                    </div>
+                </div>
+                <div class="FlexInputs">
+                    <input class="inputText" placeholder="Enter Address" type="text" name="" id="">
+                    <input class="inputSubmit" type="submit">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="w100">
+        <div class="FlexFooter">
+            <div class="footer">
+                <h2 class="footerTitle">TOOLPART</h2>
+                <p class="parrafoOne">Tienda No 6, Ibrahim Tower, Station Road, Bhayander (w), Maharashtra, 400064</p>
+                <p class="parrafoTwo">Shop On Map</p>
+                <div class="FlexRedes">
+                    <div class="redes">
+                        <i class="fa-brands fa-twitter"></i>
+                    </div>
+                    <div class="redes">
+                        <i class="fa-brands fa-facebook"></i>
+                    </div>
+                    <div class="redes">
+                        <i class="fa-brands fa-pinterest"></i>
+                    </div>
+                    <div class="redes">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <h3 class="SubtituloFooter">Need Help?</h3>
+                <div class="flexFooterHelp">
+                    <div class="iconPhoneFoooter"><a href=""><i class="fa-solid fa-phone"></i> <span>+00 123-44</span></a></div>
+                    <div class="Fechas">
+                        <p>Monday - Friday : 9:00 - 18:00</p>
+                        <p>Saturday : 9:00 - 14:00</p>
+                    </div>
+
+                    <p class="IconoCorreo"><a href=""><i class="fa-solid fa-envelope"></i> <span>demo@example.com</span></a></p>
+                </div>
+            </div>
+
+            <div class="footer">
+                <h3 class="SubtituloFooter">Information</h3>
+                <div class="flexEnlaces">
+                    <a href="">About Us</a>
+                    <a href="">Contact</a>
+                    <a href="">Compare</a>
+                    <a href="">FAQs</a>
+                    <a href="">Wishlist</a>
+                </div>
+            </div>
+
+            <div class="footer">
+                <h3 class="SubtituloFooter">Quick links</h3>
+                <div class="flexEnlaces">
+                    <a href="">Contact Information</a>
+                    <a href="">Privacy Policy</a>
+                    <a href="">Refund Policy</a>
+                    <a href="">Shipping Policy</a>
+                    <a href="">terms of Service</a>
+                </div>
+            </div>
+
+            <div class="footer">
+                <h3 class="SubtituloFooter">Quick links</h3>
+                <div class="flexEnlaces">
+                    <a href="">Our Store</a>
+                    <a href="">Accessories</a>
+                    <a href="">Hammers</a>
+                    <a href="">Washers</a>
+                    <a href="">Pounding</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="bg-color-Pagina">
+        <div class="w100">
+            <div class="FlexPiePagina">
+                <p>www.enfoqueweb.pe</p>
+                <div class="FlexTarjetas">
+                    <i class="fa-brands fa-cc-visa"></i>       <!-- Visa -->
+                    <i class="fa-brands fa-cc-mastercard"></i> <!-- Mastercard -->
+                    <i class="fa-brands fa-cc-amex"></i>       <!-- American Express -->
+                    <i class="fa-brands fa-cc-diners-club"></i><!-- Diners Club -->
+                    <i class="fa-brands fa-cc-stripe"></i>     <!-- Stripe -->
+                    <i class="fa-brands fa-cc-paypal"></i>     <!-- PayPal -->
+                </div>
+            </div>
+        </div>
+        
+    </div>
+  </footer>
+  
+
+
+
+
+  <script>
+  const hamburger = document.getElementById("hamburger");
+  const sidebar = document.getElementById("sidebar");
+  const closeSidebar = document.getElementById("closeSidebar");
+  const overlay = document.getElementById("overlay");
+
+  // abrir sidebar
+  hamburger.addEventListener("click", () => {
+    sidebar.classList.add("active");
+    overlay.classList.add("active");
+  });
+
+  // cerrar con botón
+  closeSidebar.addEventListener("click", () => {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+  });
+
+  // cerrar al hacer clic fuera (overlay)
+  overlay.addEventListener("click", () => {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+  });
+</script>
+
+<!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script src="assets/js/categories.js"></script>
+  <script src="assets/js/trending.js"></script>
+  <script src="assets/js/shop.js"></script>
+  <script src="assets/js/shopByDepart.js"></script>
+  <script src="assets/js/customers.js"></script>
+  <script src="assets/js/catalago.js"></script>
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 30,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+
+</body>
+</html>
